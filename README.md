@@ -2,7 +2,6 @@
 
 A data analytics and machine learning project that explores traffic patterns, predicts hourly vehicle volume, examines air quality, and identifies collision concentrations using public datasets.
 
-
 ## Overview
 
 This project uses historical data to investigate questions relevant to smart city planning. The notebook combines data preparation, exploratory analysis, predictive modeling, spatial clustering, and a route-selection demonstration.
